@@ -4,7 +4,11 @@ Desenvolvo sites e soluções digitais. Sou de São Paulo e estudo Desenvolvimen
 
 Uso inteligência artificial como apoio no desenvolvimento.
 
-**[Ver meu portfólio](https://israelcodando.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/israel-ricardo-45931744a/)
+## Por onde começar
+
+- **Quer um site ou sistema?** [Veja os serviços e peça um orçamento](https://israelsites.vercel.app)
+- **Tem uma vaga?** [Veja meu portfólio e baixe o currículo](https://israelcodando.vercel.app)
+- [LinkedIn](https://www.linkedin.com/in/israel-ricardo-45931744a/)
 
 ## Projetos no ar
 
@@ -28,4 +32,4 @@ HTML · CSS · JavaScript · TypeScript · Next.js · Supabase · Firebase · Py
 
 ## Contato
 
-Quer um site ou tem uma vaga? Fale comigo pelo [portfólio](https://israelcodando.vercel.app/#contato) ou pelo [LinkedIn](https://www.linkedin.com/in/israel-ricardo-45931744a/).
+Para sites e sistemas, [peça um orçamento](https://israelsites.vercel.app/#contato). Para vagas, fale comigo pelo [portfólio](https://israelcodando.vercel.app/#contato) ou pelo [LinkedIn](https://www.linkedin.com/in/israel-ricardo-45931744a/).

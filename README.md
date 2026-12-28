@@ -1,6 +1,6 @@
 # Olá, eu sou Israel 👋
 
-Desenvolvo sites e soluções digitais. Sou de São Paulo e estudo Desenvolvimento de Sistemas.
+Desenvolvo sites e soluções digitais. Sou de São Paulo e formado como técnico em Desenvolvimento de Sistemas.
 
 Uso inteligência artificial como apoio no desenvolvimento.
 
